@@ -66,8 +66,6 @@ Logs are stored locally in:
 - Transfer speed visualization.
 - No unnecessary interface clutter.
 
----
-
 ## 🖥️ Getting Started
 
 ### Requirements
@@ -84,8 +82,6 @@ Logs are stored locally in:
 ### Uninstallation
 - You can uninstall it via Windows, just like any other program.
 
----
-
 ## ⚠️ Current Limitations
 RoboTransfer is actively developed and has some known limitations:
 - It does not currently replace the native Windows keyboard `Ctrl+C` / `Ctrl+V` transfer mechanism. Dedicated Explorer context menu commands are used instead.
@@ -94,8 +90,6 @@ RoboTransfer is actively developed and has some known limitations:
 - Checksum verification covers file contents, not filesystem metadata.
 - Copying an entire drive root as a source is not supported.
 - The executable is currently not digitally signed.
-
----
 
 ## 📌 Project Status
 RoboTransfer is an independent open-source project developed to make Robocopy's powerful file transfer capabilities accessible through a modern Windows interface.
