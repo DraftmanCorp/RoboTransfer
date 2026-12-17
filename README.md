@@ -3,7 +3,7 @@
 
 RoboTransfer is a modern Windows file transfer utility powered by Microsoft's native **Robocopy** engine. Designed to bring advanced file transfer capabilities to everyday Windows users, RoboTransfer combines Robocopy's reliability and performance with a clean, native-looking Windows 11 interface. Forget command-line operations and complicated Robocopy parameters. Copy, move, monitor, verify, and manage your file transfers through an intuitive graphical interface integrated into Windows File Explorer. Know that your files arrived intact, not just that the copy operation finished.
 
-![Descrizione immagine](RoboTransfe.jpg)
+![Descrizione immagine](RoboTransfe.png)
 
 ## ✨ Key Features
 
